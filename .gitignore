@@ -1,6 +1,9 @@
 # Local review/contact-sheet exports not referenced by the site
 _review/
 
+# Vercel CLI local project link
+.vercel
+
 # OS & editor files
 .DS_Store
 Thumbs.db
