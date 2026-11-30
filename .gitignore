@@ -3,6 +3,11 @@ _review/
 
 # Vercel CLI local project link
 .vercel
+node_modules/
+
+# Local credentials (never commit environment secrets)
+.env*
+!.env.example
 
 # OS & editor files
 .DS_Store

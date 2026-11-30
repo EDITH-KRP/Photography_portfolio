@@ -1,6 +1,6 @@
 # Prajwal K R — Cinematic DOP Portfolio
 
-A lightweight static portfolio built with HTML, CSS and vanilla JavaScript. No build step, framework, backend or paid service is required.
+A lightweight portfolio built with HTML, CSS and vanilla JavaScript. The portfolio remains static-first; the optional admin uses Vercel Functions and Vercel Blob to save gallery updates and uploaded images.
 
 ## Asset inventory
 
@@ -47,9 +47,25 @@ The Selected Works section pairs C.O.D.E with a candid visual essay for wedding 
 | `P:\iphont\IMG_E3628.JPG` | `assets/images/gallery/sunset-across-the-water.webp` | Sunset over the water, without a visible subject |
 | `assets/images/projects/code-original.jpeg` | `assets/images/gallery/code-original-art.webp` | Original C.O.D.E artwork in the project gallery |
 
+## Gallery admin
+
+Open `/admin/` to sign in and manage the portfolio gallery. You can upload JPEG, PNG, WebP, or AVIF photos (up to 4 MB each), edit captions and alt text, move photos, remove photos from the gallery, add categories, and remove categories with no photos assigned. Select **Save Gallery** to publish the new arrangement to the live site. Existing gallery entries load from `assets/gallery.json` until the first saved version is created.
+
+The admin needs a Vercel Blob store and these environment variables in the Vercel project settings:
+
+| Variable | Purpose |
+| --- | --- |
+| `BLOB_READ_WRITE_TOKEN` | Connects the API to the project's Vercel Blob store. Connect a store from the Vercel Storage dashboard to add this variable. |
+| `ADMIN_PASSWORD` | The private password used to sign in. Choose a long, unique value. |
+| `ADMIN_SESSION_SECRET` | Signs the eight-hour admin session cookie. Generate a separate random value with `node -e "console.log(require('node:crypto').randomBytes(32).toString('hex'))"`. |
+
+Add the password and session secret in **Vercel → Project → Settings → Environment Variables**, select Production and Preview as needed, then redeploy. Do not commit these values. The admin uses an HTTP-only, same-site session cookie and checks same-origin requests. Uploaded images and the public gallery catalog are stored in the Blob store; admin credentials remain server-side.
+
+For local admin development, run `npm install`, create an untracked `.env.local` with the same variables (use a non-production password), and start `npm run preview`. This requires the Vercel CLI. A basic `python -m http.server` still serves the static portfolio but does not run the admin API.
+
 ## Run locally
 
-Open `index.html` in a browser, or run a simple local server from this directory:
+For a read-only static preview, run a simple local server from this directory:
 
 ```sh
 python -m http.server 8000

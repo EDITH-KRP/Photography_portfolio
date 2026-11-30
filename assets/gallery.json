@@ -1,0 +1,264 @@
+{
+  "categories": [
+    {
+      "id": "production",
+      "label": "BEHIND THE CAMERA"
+    },
+    {
+      "id": "character",
+      "label": "CHARACTER"
+    },
+    {
+      "id": "location",
+      "label": "LOCATIONS"
+    },
+    {
+      "id": "code",
+      "label": "C.O.D.E"
+    },
+    {
+      "id": "candid",
+      "label": "CANDIDS"
+    }
+  ],
+  "items": [
+    {
+      "category": "production",
+      "className": "gallery-item gallery-portrait",
+      "image": "assets/images/profile/prajwal-camera.jpeg",
+      "alt": "Prajwal on set with his camera",
+      "caption": "01 — BEHIND THE CAMERA"
+    },
+    {
+      "category": "production",
+      "className": "gallery-item gallery-camera",
+      "image": "assets/images/bts/camera-set-red-blue.webp",
+      "alt": "Prajwal filming a shot under red and blue light",
+      "caption": "02 — FINDING THE LIGHT"
+    },
+    {
+      "category": "character",
+      "className": "gallery-item gallery-silhouette",
+      "image": "assets/images/bts/low-key-silhouette.webp",
+      "alt": "A backlit silhouette study",
+      "caption": "03 — EDGE OF LIGHT"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-sparks",
+      "image": "assets/images/bts/deepavali-sparks.webp",
+      "alt": "A figure watching a fountain of Deepavali sparks",
+      "caption": "04 — SPARKS IN THE DARK"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-landscape",
+      "image": "assets/images/gallery/silhouette-ridge-replacement.webp",
+      "alt": "A pink dawn over mountain ridges rising above a sea of cloud",
+      "caption": "05 — ABOVE THE CLOUDS"
+    },
+    {
+      "category": "character",
+      "className": "gallery-item gallery-deepavali",
+      "image": "assets/images/gallery/character-deepavali.webp",
+      "alt": "A woman smiling as her dog nuzzles her cheek",
+      "caption": "06 — A MOMENT WITH HER DOG"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-light",
+      "image": "assets/images/gallery/diwali-light-frame-replacement.webp",
+      "alt": "Street lamps glowing along a waterfront beneath an amber sunset",
+      "caption": "07 — AMBER HOUR"
+    },
+    {
+      "category": "production",
+      "className": "gallery-item gallery-clapper",
+      "image": "assets/images/gallery/on-set-clapperboard.webp",
+      "alt": "Clapperboard held on a film set",
+      "caption": "08 — BEFORE THE TAKE"
+    },
+    {
+      "category": "code",
+      "className": "gallery-item gallery-code",
+      "image": "assets/images/gallery/code-poster-moment.webp",
+      "alt": "C.O.D.E poster held at an event",
+      "caption": "09 — C.O.D.E / THE POSTER"
+    },
+    {
+      "category": "character",
+      "className": "gallery-item gallery-car",
+      "image": "assets/images/gallery/window-light-portrait.webp",
+      "alt": "A woman framed through a car window in soft blue light",
+      "caption": "10 — THROUGH THE WINDOW"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-waterfall",
+      "image": "assets/images/gallery/waterfall-location-replacement.webp",
+      "alt": "A pale road winding through layered green hills",
+      "caption": "11 — THE RIDGE ROAD"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-sunset",
+      "image": "assets/images/gallery/sunset-across-the-water.webp",
+      "alt": "The sun setting over a quiet lake, reflected in rippled water",
+      "caption": "12 — SUNSET ACROSS THE WATER"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-birds",
+      "image": "assets/images/gallery/birds-at-dusk.webp",
+      "alt": "A flock crossing the dusk sky above a city",
+      "caption": "13 — MIGRATION AT DUSK"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-water",
+      "image": "assets/images/gallery/movement-on-water.webp",
+      "alt": "Birds moving across softly rippled evening water",
+      "caption": "14 — MOVEMENT ON WATER"
+    },
+    {
+      "category": "production",
+      "className": "gallery-item gallery-neon",
+      "image": "assets/images/gallery/camera-in-neon-replacement.webp",
+      "alt": "A performer turned toward a narrow red and teal edge light",
+      "caption": "15 — SHAPED BY COLOUR"
+    },
+    {
+      "category": "production",
+      "className": "gallery-item gallery-gear",
+      "image": "assets/images/gallery/camera-kit-replacement.webp",
+      "alt": "The C.O.D.E film team celebrates an award together on stage",
+      "caption": "16 — C.O.D.E / ON STAGE"
+    },
+    {
+      "category": "character",
+      "className": "gallery-item gallery-character-water",
+      "image": "assets/images/gallery/character-by-the-waterfall-replacement.webp",
+      "alt": "A woman in a pale sari with a thoughtful half-smile in a garden",
+      "caption": "17 — GARDEN / STILLNESS"
+    },
+    {
+      "category": "character",
+      "className": "gallery-item gallery-character-landscape",
+      "image": "assets/images/gallery/character-in-the-landscape-replacement.webp",
+      "alt": "A woman smiling by a lake beneath cloudy hills",
+      "caption": "18 — OPEN WATER / WARMTH"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-river",
+      "image": "assets/images/gallery/river-valley.webp",
+      "alt": "A broad river winding through a green valley beneath clouded skies",
+      "caption": "19 — THE RIVER BENDS"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-falls",
+      "image": "assets/images/gallery/waterfall-below-the-lookout.webp",
+      "alt": "Water spilling over dark rock below a forested lookout",
+      "caption": "20 — WATERFALL / WIDE"
+    },
+    {
+      "category": "location",
+      "className": "gallery-item gallery-boat",
+      "image": "assets/images/gallery/boat-on-the-river-replacement.webp",
+      "alt": "A wide blue-hour mountain valley resting above low cloud",
+      "caption": "21 — BLUE HOUR / MOUNTAIN AIR"
+    },
+    {
+      "category": "code",
+      "className": "gallery-item gallery-code-art",
+      "image": "assets/images/gallery/code-original-art.webp",
+      "alt": "Original C.O.D.E film artwork",
+      "caption": "22 — C.O.D.E / ORIGINAL ART"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/friends-laughing.webp",
+      "alt": "Two friends laugh together in a garden",
+      "caption": "23 — THE LAUGH BETWEEN FRAMES"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/friends-in-conversation.webp",
+      "alt": "Friends share a relaxed conversation and smiles in a garden",
+      "caption": "24 — STORIES IN THE GARDEN"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/friends-in-conversation.webp",
+      "alt": "Friends smile and talk together in a garden",
+      "caption": "25 — STORIES IN THE GARDEN"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/friends-after-the-ceremony.webp",
+      "alt": "A group of friends in traditional dress sharing a smile",
+      "caption": "26 — TOGETHER AFTER THE CEREMONY"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/glance-over-the-shoulder.webp",
+      "alt": "A woman turns with a warm smile beside a fountain",
+      "caption": "27 — THE GLANCE BACK"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/together-by-the-fountain.webp",
+      "alt": "Three friends share a relaxed moment by a fountain",
+      "caption": "28 — A LITTLE CLOSER"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/friend-interaction.webp",
+      "alt": "Two friends share a warm, candid moment together",
+      "caption": "29 — A MOMENT BETWEEN FRIENDS"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/shared-smile-among-the-palms.webp",
+      "alt": "Two friends in traditional dress share a warm smile among the palms",
+      "caption": "30 — A SHARED SMILE"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/the-greeting.webp",
+      "alt": "An elder greets a guest with a warm smile at a ceremony",
+      "caption": "31 — THE GREETING"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/the-presentation.webp",
+      "alt": "Community members share a presentation during a ceremony",
+      "caption": "32 — THE PRESENTATION"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/after-the-speech.webp",
+      "alt": "Guests smile and talk together after a speech",
+      "caption": "33 — AFTER THE SPEECH"
+    },
+    {
+      "category": "candid",
+      "className": "gallery-item gallery-candid",
+      "image": "assets/images/gallery/candids/song-for-the-room.webp",
+      "alt": "A woman sings while a guest listens with a smile",
+      "caption": "34 — A SONG FOR THE ROOM"
+    }
+  ]
+}

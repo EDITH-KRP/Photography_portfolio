@@ -1,0 +1,15 @@
+{
+  "name": "prajwal-cinematic-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "preview": "vercel dev"
+  },
+  "dependencies": {
+    "@vercel/blob": "^2.0.0",
+    "busboy": "^1.6.0"
+  },
+  "overrides": {
+    "zod": "^4.6.7"
+  }
+}

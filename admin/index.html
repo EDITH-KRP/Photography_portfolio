@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#10100f">
+  <title>Gallery Admin — Prajwal K R</title>
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/admin.css">
+  <script defer src="/js/admin.js"></script>
+</head>
+<body>
+  <header class="admin-top"><a href="/" class="admin-brand">PRAJWAL <i>K R</i><span>GALLERY ADMIN</span></a><a href="/" class="back-link">VIEW PORTFOLIO ↗</a></header>
+  <main class="admin-shell">
+    <section class="admin-intro"><p class="eyebrow">THE FRAME, IN YOUR HANDS</p><h1>Gallery<br><em>management.</em></h1><p>Arrange your photographs, shape the categories, and keep the portfolio current.</p></section>
+    <section class="notice" id="setup-notice" hidden>
+      <span class="notice-icon">i</span><div><h2>One-time setup needed</h2><p>The admin page is ready, but Vercel needs a Blob store and three project environment variables before sign-in and uploads can work.</p><ol><li>Create a <a href="https://vercel.com/dashboard/stores" target="_blank" rel="noopener noreferrer">Vercel Blob store</a> and connect it to this project.</li><li>Add <code>ADMIN_PASSWORD</code>, <code>ADMIN_SESSION_SECRET</code>, and the generated <code>BLOB_READ_WRITE_TOKEN</code> in Project Settings → Environment Variables.</li><li>Redeploy the project, then return here and sign in.</li></ol><p class="notice-foot">Use a long, unique password and a separate random value for the session secret.</p></div>
+    </section>
+    <section class="login-card" id="login-card" hidden>
+      <p class="eyebrow">PRIVATE AREA</p><h2>Welcome back.</h2><p>Sign in to edit the live gallery.</p>
+      <form id="login-form"><label for="admin-password">ADMIN PASSWORD</label><div class="password-row"><input id="admin-password" name="password" type="password" autocomplete="current-password" required><button type="submit" class="button">SIGN IN <span>↗</span></button></div></form>
+      <p class="status" id="login-status" aria-live="polite"></p>
+    </section>
+    <section class="editor" id="editor" hidden>
+      <div class="editor-head"><div><p class="eyebrow">YOUR VISUAL INDEX</p><h2>Photographs <span id="photo-count">0</span></h2></div><button id="logout-button" class="quiet-button" type="button">SIGN OUT</button></div>
+      <div class="toolbar">
+        <label class="upload-button" for="photo-files"><span>＋</span> ADD PHOTOGRAPHS</label><input id="photo-files" type="file" accept="image/jpeg,image/png,image/webp,image/avif" multiple hidden>
+        <label class="category-picker-label" for="upload-category">PLACE IN</label><select id="upload-category" aria-label="Choose a category for new photographs"></select>
+        <button id="save-button" class="button save-button" type="button">SAVE GALLERY <span>↗</span></button>
+      </div>
+      <p class="helper-line">JPEG, PNG, WebP or AVIF · up to 4 MB per image. Changes go live on the portfolio after saving.</p>
+      <p class="status editor-status" id="editor-status" aria-live="polite"></p>
+      <section class="category-panel"><div class="category-panel-head"><div><p class="eyebrow">HOW VISITORS EXPLORE</p><h3>Categories</h3></div><div class="add-category"><input id="new-category" maxlength="40" placeholder="New category name" aria-label="New category name"><button id="add-category-button" class="quiet-button" type="button">ADD CATEGORY +</button></div></div><div id="category-list" class="category-list"></div></section>
+      <div id="photo-list" class="photo-list"></div>
+      <div class="bottom-save"><span>Have a new frame ready?</span><button class="button save-button" type="button">SAVE GALLERY <span>↗</span></button></div>
+    </section>
+  </main>
+  <footer class="admin-footer"><a href="/">PRAJWAL K R</a><span>EVERY FRAME HAS A STORY.</span></footer>
+</body>
+</html>
